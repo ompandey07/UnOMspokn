@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>UnOMspokn</title>
+<meta name="description" content="UnOMspokn: every link of UnOMspokn (Om Pandey), software developer and content creator from Nepal, in one place.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="Om Pandey">
+<meta name="theme-color" content="#171717">
+<meta name="color-scheme" content="dark">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="UnOMspokn">
+<meta property="og:title" content="UnOMspokn">
+<meta property="og:description" content="Every link of UnOMspokn in one place.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="UnOMspokn">
+<link rel="icon" href="Logo.png" type="image/png">
+<link rel="apple-touch-icon" href="Logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400&family=Manrope:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,400..900;1,9..144,300..700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#171717;--cu:#B97044;--tx:#F1EEE9;--mu:#A5A19B;--sf:#292725;--ac:#3A302B;--serif:"Fraunces",Georgia,serif;--sans:"Manrope",system-ui,sans-serif;--mono:"DM Mono",ui-monospace,monospace}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scrollbar-width:thin;scrollbar-color:var(--cu) var(--bg)}
+::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{background:var(--bg)}::-webkit-scrollbar-thumb{background:var(--cu);border:2px solid var(--bg)}
+body{background:var(--bg);color:var(--tx);font:400 1rem/1.6 var(--sans);-webkit-font-smoothing:antialiased;min-height:100svh;overflow-x:hidden;
+ background-image:radial-gradient(480px circle at var(--mx,50%) var(--my,18%),rgba(185,112,68,.16),transparent 62%)}
+a{color:inherit}button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--cu);outline-offset:3px}
+::selection{background:var(--cu);color:var(--bg)}
+.meta{font:400 .75rem/1.6 var(--mono);letter-spacing:.08em;color:var(--mu)}
+.label{font:400 .72rem/1.4 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--cu)}
+.ic{width:1.35rem;height:1.35rem;stroke:currentColor;fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.wrap{width:min(100%,38rem);margin:0 auto;padding:1.25rem 1.25rem calc(3rem + env(safe-area-inset-bottom,0px))}
+@keyframes in{from{opacity:0;transform:translateY(18px)}}
+@keyframes up{to{transform:none}}
+@keyframes draw{from{stroke-dashoffset:1}}
+@keyframes dash{to{stroke-dashoffset:-24}}
+
+/* cover */
+.cover{position:relative;height:clamp(9rem,32vw,12rem);overflow:hidden;background:
+ linear-gradient(135deg,var(--ac),var(--sf) 55%,#1f1c1a),var(--sf);border-bottom:2px solid var(--cu);animation:in 1s both}
+.cover svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.tw{animation:tw 3s ease-in-out infinite}.d2{animation-delay:-1s}.d3{animation-delay:-2s}
+.sun{transform-origin:450px 105px;animation:sun 5s ease-in-out infinite}
+.fl{animation:fl 5s ease-in-out infinite}
+.cl{animation:cl 14s ease-in-out infinite alternate}
+.net{animation:dash 2.5s linear infinite}
+.nd{transform-box:fill-box;transform-origin:center;animation:sun 2.4s ease-in-out infinite}
+@keyframes tw{50%{opacity:.15}}@keyframes sun{50%{transform:scale(1.15);opacity:.75}}
+@keyframes fl{50%{transform:translateY(-8px)}}@keyframes cl{to{transform:translateX(50px)}}
+.cover::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 55%,rgba(23,23,23,.55))}
+
+/* profile */
+.prof{text-align:center;padding-top:0}
+.av{position:relative;width:8rem;height:8rem;margin:-4rem auto 1.3rem;z-index:2;animation:in 1s .15s both}
+.frame{position:absolute;inset:0;background:var(--sf);border:4px solid var(--bg);border-radius:50%;box-shadow:0 0 0 1.5px var(--cu);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.frame img{width:100%;height:100%;object-fit:cover;display:block}
+.om{font:italic 400 2.6rem var(--serif);color:var(--cu)}
+h1{font:900 clamp(2.3rem,11vw,3.6rem)/1 var(--serif);letter-spacing:-.035em;color:transparent;-webkit-text-stroke:1.2px var(--tx);white-space:nowrap}
+h1 span{display:inline-block;overflow:hidden;vertical-align:top;padding:.12em .03em 0;margin:-.12em -.03em 0}
+h1 i{display:inline-block;font-style:inherit;transform:translateY(110%);animation:up 1s calc(var(--i)*60ms + .3s) cubic-bezier(.2,.7,.2,1) forwards;transition:color .3s}
+h1 .o i{color:var(--cu);-webkit-text-stroke:0;font-style:italic;font-weight:400}
+h1 span:hover i{color:var(--tx)}
+.acts{display:flex;justify-content:center;flex-wrap:wrap;gap:.6rem;margin-top:1.6rem;animation:in 1s 1.2s both}
+.btn{display:inline-flex;align-items:center;gap:.6rem;background:none;border:1px solid #3d3a37;padding:.6rem 1.1rem;cursor:pointer;text-decoration:none;font:400 .75rem var(--mono);letter-spacing:.1em;text-transform:uppercase;transition:.25s}
+.btn .ic{width:1rem;height:1rem}
+.btn:hover{border-color:var(--cu);background:var(--cu);color:var(--bg)}
+.btn.pri{background:var(--cu);border-color:var(--cu);color:var(--bg)}.btn.pri:hover{background:var(--tx);border-color:var(--tx)}
+
+/* signal wave */
+.wave{display:block;width:100%;height:40px;margin:2.2rem 0 2rem;overflow:visible}
+.wave path{stroke-width:1;vector-effect:non-scaling-stroke}
+.wave .a{stroke-dasharray:1;animation:draw 2.4s 1.4s ease-out backwards}
+.wave .b{stroke-dasharray:2 10;animation:dash 3s linear infinite}
+
+/* featured */
+.feat{display:grid;grid-template-columns:auto 1fr auto;gap:1.2rem;align-items:center;padding:1.5rem 1.4rem;background:var(--ac);border-top:2px solid var(--cu);text-decoration:none;position:relative;overflow:hidden;animation:in .9s 1.4s both;transition:transform .4s}
+.feat:hover{transform:translateY(-3px)}
+.feat::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:100%;background:var(--cu);transform:scaleX(0);transform-origin:0 50%;transition:transform .6s}
+.feat:hover::after{transform:scaleX(1)}
+.feat .ico{width:3.4rem;height:3.4rem}.feat .ico .ic{width:1.8rem;height:1.8rem}
+.feat b{font:500 1.5rem/1.1 var(--serif);display:block;margin:.2rem 0}
+.feat small{font:400 .72rem var(--mono);color:var(--mu);word-break:break-all}
+
+/* filters */
+.chips{display:flex;gap:.5rem;margin:2.2rem 0 1.4rem;flex-wrap:wrap;align-items:center;animation:in .9s 1.5s both}
+.chips button{background:none;border:1px solid var(--sf);color:var(--mu);font:400 .75rem var(--mono);padding:.45rem .95rem;cursor:pointer;transition:.25s}
+.chips button:hover{border-color:var(--cu);color:var(--tx)}
+.chips button[aria-pressed=true]{background:var(--cu);border-color:var(--cu);color:var(--bg)}
+.chips .meta{margin-left:auto}
+
+/* link rows */
+.list{list-style:none;display:grid;gap:1rem}
+.lk{display:grid;grid-template-columns:1fr auto;border:1px solid var(--sf);background:rgba(41,39,37,.45);animation:in .8s calc(var(--i)*.08s + 1.5s) both;transition:border-color .3s,transform .3s}
+.lk:hover{border-color:var(--cu);transform:translateY(-2px)}
+.lka{display:flex;align-items:center;gap:1.1rem;padding:1.15rem 1.2rem;text-decoration:none;position:relative;overflow:hidden;transition:color .35s}
+.lka::before{content:"";position:absolute;inset:0;background:var(--cu);transform:translateX(-101%);transition:transform .5s cubic-bezier(.7,0,.2,1)}
+.lka>*{position:relative}
+.lk:hover .lka{color:var(--bg)}.lk:hover .lka::before{transform:none}
+.lka .ico{width:2.8rem;height:2.8rem;border:1px solid #3d3a37;display:flex;align-items:center;justify-content:center;color:var(--cu);transition:.35s}
+.lk:hover .lka .ico{border-color:var(--bg);color:var(--bg)}
+.tx{flex:1;min-width:0;display:flex;flex-direction:column;gap:.15rem}
+.tx b{font:500 1.15rem/1.2 var(--serif)}
+.tx small{font:400 .72rem var(--mono);color:var(--mu);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;transition:color .35s}
+.lk:hover .tx small{color:var(--ac)}
+.ar{transition:transform .35s}.lk:hover .ar,.feat:hover .ar{transform:translate(3px,-3px)}
+.cp{background:none;border:0;border-left:1px solid var(--sf);padding:0 1.2rem;cursor:pointer;color:var(--mu);transition:.25s}
+.cp:hover{background:var(--ac);color:var(--cu)}
+.lk[hidden]{display:none}
+
+/* button life */
+.btn{position:relative;overflow:hidden}
+.btn::before{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.35) 50%,transparent 65%);transform:translateX(-130%);pointer-events:none}
+.btn.pri{animation:glow 2.6s ease-out infinite}.btn.pri::before{animation:sheen 3.2s ease-in-out infinite}
+.btn:not(.pri):hover::before{animation:sheen .8s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn .ic{transition:transform .4s}
+#share .ic circle:nth-child(1){animation:nd 1.8s ease-in-out infinite}#share .ic circle:nth-child(2){animation:nd 1.8s .3s ease-in-out infinite}#share .ic circle:nth-child(3){animation:nd 1.8s .6s ease-in-out infinite}
+#share .ic circle{transform-box:fill-box;transform-origin:center}
+#share:hover .ic{transform:rotate(120deg) scale(1.15)}
+.btn[href^=mailto] .ic{animation:mail 2.8s ease-in-out infinite}
+.btn[href^=mailto]:hover .ic{animation:none;transform:translate(3px,-3px) rotate(-8deg)}
+@keyframes sheen{60%,100%{transform:translateX(130%)}}
+@keyframes glow{0%{box-shadow:0 0 0 0 rgba(185,112,68,.55)}70%,100%{box-shadow:0 0 0 .8rem rgba(185,112,68,0)}}
+@keyframes nd{50%{transform:scale(1.35)}}
+@keyframes mail{0%,60%,100%{transform:none}70%{transform:translateY(-3px) rotate(-6deg)}80%{transform:translateY(0) rotate(5deg)}90%{transform:rotate(-3deg)}}
+
+/* animated backgrounds */
+.prof{position:relative}.prof>*:not(.fx){position:relative;z-index:1}
+.prof>.av{z-index:3}
+.fx{position:absolute;left:0;top:3.6rem;width:100%;height:auto;pointer-events:none;z-index:0;overflow:visible}
+.ob{offset-rotate:0deg;animation:orb 9s linear infinite}
+@keyframes orb{to{offset-distance:100%}}
+.scan{animation:scan 6s ease-in-out infinite}@keyframes scan{from{transform:translateX(-120px)}to{transform:translateX(620px)}}
+.feat>*:not(.fx2){position:relative}
+.fx2{position:absolute;right:0;top:0;height:100%;width:72%;opacity:.6;pointer-events:none}
+.gl{transform-box:fill-box;transform-origin:center;animation:gl 5s ease-in-out infinite alternate}
+@keyframes gl{from{transform:scaleX(1)}to{transform:scaleX(.12)}}
+.rp{transform-box:fill-box;transform-origin:center;animation:rp 3.6s ease-out infinite}
+@keyframes rp{from{transform:scale(.45);opacity:.9}to{transform:scale(1.25);opacity:0}}
+.lk{position:relative}
+.lk .bg{position:absolute;right:3.4rem;top:0;height:100%;width:62%;opacity:.5;pointer-events:none;z-index:0}
+.lka{z-index:1}.cp{position:relative;z-index:1}
+.rs{animation:rs 4s ease-in infinite}@keyframes rs{from{transform:translateY(0);opacity:0}25%{opacity:.9}to{transform:translateY(-75px);opacity:0}}
+.rt{transform-box:fill-box;transform-origin:center;animation:rt 9s linear infinite}.rv{animation-direction:reverse;animation-duration:6s}
+@keyframes rt{to{transform:rotate(360deg)}}
+.eq{transform-box:fill-box;transform-origin:50% 100%;animation:eq 1s ease-in-out infinite alternate;animation-delay:calc(var(--d)*-.13s)}
+@keyframes eq{from{transform:scaleY(.15)}to{transform:scaleY(1)}}
+.sl{animation:sl 2.4s linear infinite}@keyframes sl{to{transform:translateX(-24px)}}
+.sd{animation:sd 3s ease-in-out infinite alternate}@keyframes sd{to{transform:translateX(-34px)}}
+.bk{animation:bk 1s steps(2) infinite}@keyframes bk{50%{opacity:0}}
+
+/* responsive */
+@media(min-width:768px){.wrap{width:min(100%,42rem);padding-top:2rem}.cover{height:13rem}.av{width:9rem;height:9rem;margin-top:-4.5rem}.lka{padding:1.3rem 1.4rem}}
+@media(max-width:480px){
+ .lk .bg{width:55%;right:3rem}
+ .wrap{padding-left:.9rem;padding-right:.9rem}
+ .av{width:6.8rem;height:6.8rem;margin-top:-3.4rem}
+ .feat{grid-template-columns:auto 1fr auto;gap:.9rem;padding:1.2rem 1rem}.feat .ico{width:2.6rem;height:2.6rem}.feat .ico .ic{width:1.4rem;height:1.4rem}.feat b{font-size:1.25rem}
+ .chips{margin:1.8rem 0 1.1rem}.chips .meta{width:100%;margin-left:0}
+ .lka{gap:.85rem;padding:1rem .9rem}.lka .ico{width:2.4rem;height:2.4rem}.tx b{font-size:1.05rem}.cp{padding:0 1rem}
+ .btn{padding:.55rem .95rem}
+}
+@media(max-width:340px){h1{font-size:2rem}.acts{gap:.4rem}.btn{letter-spacing:.05em}}
+@media(hover:none){.lk:hover,.feat:hover{transform:none}}
+#toast{position:fixed;left:50%;bottom:calc(1.5rem + env(safe-area-inset-bottom,0px));max-width:90vw;transform:translate(-50%,20px);background:var(--cu);color:var(--bg);font:400 .78rem var(--mono);padding:.6rem 1.1rem;opacity:0;pointer-events:none;transition:.35s;z-index:20}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}h1 i{transform:none}.wave .a{stroke-dasharray:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+ <symbol id="arrow" viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></symbol>
+ <symbol id="copy" viewBox="0 0 24 24"><rect width="13" height="13" x="9" y="9" rx="1"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></symbol>
+</defs></svg>
+<main class="wrap">
+ <div class="cover"><svg viewBox="0 0 600 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+  <defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#171717"/><stop offset="1" stop-color="#3A302B"/></linearGradient><radialGradient id="sn"><stop offset="0" stop-color="#B97044" stop-opacity=".55"/><stop offset="1" stop-color="#B97044" stop-opacity="0"/></radialGradient></defs>
+  <rect width="600" height="200" fill="url(#sk)"/>
+  <g fill="#F1EEE9"><circle class="tw" cx="60" cy="30" r="1.2"/><circle class="tw d2" cx="150" cy="55" r="1"/><circle class="tw d3" cx="240" cy="22" r="1.3"/><circle class="tw" cx="330" cy="48" r="1"/><circle class="tw d2" cx="430" cy="26" r="1.2"/><circle class="tw d3" cx="540" cy="52" r="1"/><circle class="tw d2" cx="490" cy="14" r="1"/></g>
+  <circle class="sun" cx="450" cy="105" r="70" fill="url(#sn)"/><circle cx="450" cy="105" r="22" fill="#B97044" opacity=".9"/>
+  <g class="cl" fill="none" stroke="#F1EEE9" stroke-opacity=".18" stroke-width="2" stroke-linecap="round"><path d="M40 70h60M70 78h40"/><path d="M300 40h50M320 48h36"/></g>
+  <path d="M0 150L70 98l28 30 52-62 60 78 40-34 70 74 60-52 50 36 60-70 70 80V200H0z" fill="#2a2420"/>
+  <path d="M0 175l60-42 44 30 70-58 56 62 60-34 80 52 60-44 70 46V200H0z" fill="#1d1a18"/>
+  <path d="M150 66l-14 18 10-4 6 8 6-10 8 6z" fill="#F1EEE9" opacity=".55"/>
+  <g class="net" fill="none" stroke="#B97044" stroke-width="1" stroke-dasharray="3 6"><path d="M80 150L170 120 260 140 350 105 470 130"/><path d="M170 120L210 160M350 105L380 150"/></g>
+  <g fill="#B97044"><circle class="nd" cx="80" cy="150" r="3"/><circle class="nd d2" cx="170" cy="120" r="3"/><circle class="nd d3" cx="260" cy="140" r="3"/><circle class="nd" cx="350" cy="105" r="3"/><circle class="nd d2" cx="470" cy="130" r="3"/></g>
+  <g font-family="DM Mono,monospace" font-size="13" fill="#B97044" fill-opacity=".8"><text class="fl" x="30" y="115">&lt;/&gt;</text><text class="fl d2" x="215" y="85">{ }</text><text class="fl d3" x="540" y="120">AI</text><text class="fl d2" x="395" y="62">01</text></g>
+</svg></div>
+ <header class="prof">
+  <svg class="fx" viewBox="0 0 600 120" aria-hidden="true" fill="none" stroke="#B97044">
+   <defs><linearGradient id="sc"><stop offset="0" stop-color="#B97044" stop-opacity="0"/><stop offset=".5" stop-color="#B97044" stop-opacity=".22"/><stop offset="1" stop-color="#B97044" stop-opacity="0"/></linearGradient></defs>
+   <ellipse cx="300" cy="60" rx="272" ry="48" stroke-opacity=".28" stroke-dasharray="2 7"/>
+   <ellipse cx="300" cy="60" rx="200" ry="32" stroke-opacity=".2"/>
+   <circle class="ob" r="3.5" fill="#B97044" stroke="none" style="offset-path:path('M28 60a272 48 0 1 0 544 0a272 48 0 1 0 -544 0')"/>
+   <circle class="ob" r="2.5" fill="#F1EEE9" stroke="none" style="offset-path:path('M100 60a200 32 0 1 0 400 0a200 32 0 1 0 -400 0');animation-duration:6s;animation-direction:reverse"/>
+   <rect class="scan" x="0" y="8" width="90" height="104" fill="url(#sc)" stroke="none"/>
+   <g stroke-opacity=".6" stroke-linecap="round"><path class="tw" d="M60 20h8M64 16v8"/><path class="tw d2" d="M540 96h8M544 92v8"/><path class="tw d3" d="M520 26h6M523 23v6"/><path class="tw d2" d="M80 98h6M83 95v6"/></g>
+   <g font-family="DM Mono,monospace" font-size="11" fill="#B97044" fill-opacity=".55" stroke="none"><text class="fl" x="20" y="64">{</text><text class="fl d2" x="570" y="64">}</text></g>
+  </svg>
+  <div class="av">
+   <div class="frame"><img src="Profile.jpeg" alt="Om Pandey" width="128" height="128" decoding="async" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'om',textContent:'OM'}))"></div>
+  </div>
+  <h1 aria-label="UnOMspokn"><span class="l"><i>U</i></span><span class="l"><i>n</i></span><span class="o"><i>O</i></span><span class="o"><i>M</i></span><span class="l"><i>s</i></span><span class="l"><i>p</i></span><span class="l"><i>o</i></span><span class="l"><i>k</i></span><span class="l"><i>n</i></span></h1>
+  <div class="acts">
+   <button class="btn pri" id="share" type="button"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>Share</button>
+   <a class="btn" href="mailto:admin@omkumarpandey.com.np"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="1"/><path d="M22 7l-10 6L2 7"/></svg>Email</a>
+  </div>
+ </header>
+
+ <svg class="wave" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true" fill="none" stroke="#B97044"><path class="a" pathLength="1" d="M0 30C100 0 200 0 300 30S500 60 600 30S800 0 900 30S1100 60 1200 30"/><path class="b" stroke-opacity=".5" d="M0 30C100 60 200 60 300 30S500 0 600 30S800 60 900 30S1100 0 1200 30"/></svg>
+
+ <a class="feat" href="https://unomspokn.omkumarpandey.com.np/" target="_blank" rel="noopener noreferrer"><svg class="fx2" viewBox="0 0 400 110" preserveAspectRatio="xMaxYMid slice" aria-hidden="true" fill="none" stroke="#B97044">
+  <circle class="rp" cx="320" cy="55" r="55"/><circle class="rp d2" cx="320" cy="55" r="55"/>
+  <circle cx="320" cy="55" r="42" stroke-opacity=".7"/><path d="M278 55h84M320 13v84" stroke-opacity=".35"/>
+  <ellipse class="gl" cx="320" cy="55" rx="42" ry="42"/><ellipse class="gl d2" cx="320" cy="55" rx="42" ry="42" stroke-opacity=".6"/><ellipse class="gl d3" cx="320" cy="55" rx="42" ry="42" stroke-opacity=".4"/>
+  <circle class="ob" r="3" fill="#F1EEE9" stroke="none" style="offset-path:path('M380 55a60 60 0 1 0 -120 0a60 60 0 1 0 120 0');animation-duration:6s"/>
+  <g stroke-opacity=".3" stroke-dasharray="2 6" class="net"><path d="M0 85H250M60 25H230"/></g>
+ </svg><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg></span><span><span class="label">Main site</span><b>UnOMspokn</b><small>unomspokn.omkumarpandey.com.np</small></span><svg class="ic ar" aria-hidden="true"><use href="#arrow"/></svg></a>
+
+ <div class="chips" role="group" aria-label="Filter links"><button type="button" aria-pressed="true" data-c="all">All</button><button type="button" aria-pressed="false" data-c="Social">Social</button><button type="button" aria-pressed="false" data-c="Professional">Professional</button><span class="meta" id="count"></span></div>
+ <ul class="list" id="list">
+   <li class="lk" data-cat="Social" style="--i:3"><svg class="bg" viewBox="0 0 240 70" preserveAspectRatio="xMaxYMid slice" aria-hidden="true" fill="none" stroke="#B97044"><circle class="rs" cx="50" cy="66" r="6"/><circle class="rs d2" cx="105" cy="66" r="4"/><circle class="rs d3" cx="150" cy="66" r="8"/><circle class="rs d2" cx="195" cy="66" r="5"/><circle class="rs" cx="225" cy="66" r="3"/><path class="tw" d="M18 30c0-6 8-6 8 0s-8 10-8 10-8-4-8-10 8-6 8 0z" transform="translate(110 -6)"/></svg><a class="lka" href="https://www.facebook.com/UnOMspokn/" target="_blank" rel="noopener noreferrer"><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></span><span class="tx"><b>Facebook</b><small>UnOMspokn</small></span><svg class="ic ar" aria-hidden="true"><use href="#arrow"/></svg></a><button class="cp" type="button" data-u="https://www.facebook.com/UnOMspokn/" aria-label="Copy Facebook link"><svg class="ic" aria-hidden="true"><use href="#copy"/></svg></button></li>
+   <li class="lk" data-cat="Social" style="--i:4"><svg class="bg" viewBox="0 0 240 70" preserveAspectRatio="xMaxYMid slice" aria-hidden="true" fill="none" stroke="#B97044"><rect class="rt" x="150" y="12" width="46" height="46" rx="13"/><rect class="rt rv" x="158" y="20" width="30" height="30" rx="9" stroke-opacity=".6"/><circle class="nd" cx="173" cy="35" r="5"/><circle class="tw" cx="205" cy="20" r="2" fill="#B97044"/><circle class="tw d2" cx="110" cy="50" r="2" fill="#B97044"/><circle class="tw d3" cx="80" cy="22" r="1.5" fill="#B97044"/></svg><a class="lka" href="https://www.instagram.com/unomspokn/" target="_blank" rel="noopener noreferrer"><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path d="M17.5 6.5h.01"/></svg></span><span class="tx"><b>Instagram</b><small>@unomspokn</small></span><svg class="ic ar" aria-hidden="true"><use href="#arrow"/></svg></a><button class="cp" type="button" data-u="https://www.instagram.com/unomspokn/" aria-label="Copy Instagram link"><svg class="ic" aria-hidden="true"><use href="#copy"/></svg></button></li>
+   <li class="lk" data-cat="Social" style="--i:5"><svg class="bg" viewBox="0 0 240 70" preserveAspectRatio="xMaxYMid slice" aria-hidden="true" fill="none" stroke="#B97044"><g><rect class="eq" style="--d:3" x="143" y="14" width="6" height="46" rx="2" fill="#B97044" stroke="none"/><rect class="eq" style="--d:7" x="187" y="14" width="6" height="46" rx="2" fill="#B97044" stroke="none"/><rect class="eq" style="--d:1" x="121" y="14" width="6" height="46" rx="2" fill="#B97044" stroke="none"/><rect class="eq" style="--d:9" x="209" y="14" width="6" height="46" rx="2" fill="#B97044" stroke="none"/><rect class="eq" style="--d:4" x="154" y="14" width="6" height="46" rx="2" fill="#B97044" stroke="none"/><rect class="eq" style="--d:11" x="231" y="14" width="6" height="46" rx="2" fill="#B97044" stroke="none"/><rect class="eq" style="--d:2" x="132" y="14" width="6" height="46" rx="2" fill="#B97044" stroke="none"/><rect class="eq" style="--d:8" x="198" y="14" width="6" height="46" rx="2" fill="#B97044" stroke="none"/><rect class="eq" style="--d:5" x="165" y="14" width="6" height="46" rx="2" fill="#B97044" stroke="none"/><rect class="eq" style="--d:10" x="220" y="14" width="6" height="46" rx="2" fill="#B97044" stroke="none"/><rect class="eq" style="--d:0" x="110" y="14" width="6" height="46" rx="2" fill="#B97044" stroke="none"/></g></svg><a class="lka" href="https://www.tiktok.com/@unomspokn" target="_blank" rel="noopener noreferrer"><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 3c.5 3 2.5 5 5.5 5.2"/></svg></span><span class="tx"><b>TikTok</b><small>@unomspokn</small></span><svg class="ic ar" aria-hidden="true"><use href="#arrow"/></svg></a><button class="cp" type="button" data-u="https://www.tiktok.com/@unomspokn" aria-label="Copy TikTok link"><svg class="ic" aria-hidden="true"><use href="#copy"/></svg></button></li>
+   <li class="lk" data-cat="Social" style="--i:6"><svg class="bg" viewBox="0 0 240 70" preserveAspectRatio="xMaxYMid slice" aria-hidden="true" fill="none" stroke="#B97044"><g class="sl" stroke-opacity=".5"><path d="M60 70L130 0M84 70L154 0M108 70L178 0M132 70L202 0M156 70L226 0M180 70L250 0M204 70L274 0"/></g><rect class="bk" x="206" y="24" width="8" height="22" fill="#B97044" stroke="none"/></svg><a class="lka" href="https://x.com/un_spokenlogic" target="_blank" rel="noopener noreferrer"><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4l11.5 16H20L8.5 4z"/><path d="M4 20l6.8-6.8M13.2 10.8L20 4"/></svg></span><span class="tx"><b>X</b><small>@un_spokenlogic</small></span><svg class="ic ar" aria-hidden="true"><use href="#arrow"/></svg></a><button class="cp" type="button" data-u="https://x.com/un_spokenlogic" aria-label="Copy X link"><svg class="ic" aria-hidden="true"><use href="#copy"/></svg></button></li>
+   <li class="lk" data-cat="Professional" style="--i:7"><svg class="bg" viewBox="0 0 240 70" preserveAspectRatio="xMaxYMid slice" aria-hidden="true" fill="none" stroke="#B97044"><path class="net" d="M0 48H240" stroke-opacity=".6"/><path class="net" d="M70 48C90 48 90 20 110 20H165C185 20 185 48 205 48" stroke-opacity=".8"/><circle class="nd" cx="70" cy="48" r="4" fill="#B97044"/><circle class="nd d2" cx="110" cy="20" r="4" fill="#B97044"/><circle class="nd d3" cx="165" cy="20" r="4" fill="#B97044"/><circle class="nd" cx="205" cy="48" r="4" fill="#B97044"/></svg><a class="lka" href="https://github.com/ompandey07" target="_blank" rel="noopener noreferrer"><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg></span><span class="tx"><b>GitHub</b><small>github.com/ompandey07</small></span><svg class="ic ar" aria-hidden="true"><use href="#arrow"/></svg></a><button class="cp" type="button" data-u="https://github.com/ompandey07" aria-label="Copy GitHub link"><svg class="ic" aria-hidden="true"><use href="#copy"/></svg></button></li>
+   <li class="lk" data-cat="Professional" style="--i:8"><svg class="bg" viewBox="0 0 240 70" preserveAspectRatio="xMaxYMid slice" aria-hidden="true" fill="none" stroke="#B97044"><path class="net" d="M30 50L90 20 150 48 205 18M90 20L110 58M150 48L190 62" stroke-opacity=".7"/><circle class="nd" cx="30" cy="50" r="4" fill="#B97044"/><circle class="nd d2" cx="90" cy="20" r="5" fill="#B97044"/><circle class="nd d3" cx="150" cy="48" r="4" fill="#B97044"/><circle class="nd" cx="205" cy="18" r="5" fill="#B97044"/><circle class="nd d2" cx="110" cy="58" r="3" fill="#B97044"/><circle class="nd d3" cx="190" cy="62" r="3" fill="#B97044"/></svg><a class="lka" href="https://www.linkedin.com/in/iamompandey/" target="_blank" rel="noopener noreferrer"><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg></span><span class="tx"><b>LinkedIn</b><small>in/iamompandey</small></span><svg class="ic ar" aria-hidden="true"><use href="#arrow"/></svg></a><button class="cp" type="button" data-u="https://www.linkedin.com/in/iamompandey/" aria-label="Copy LinkedIn link"><svg class="ic" aria-hidden="true"><use href="#copy"/></svg></button></li>
+   <li class="lk" data-cat="Professional" style="--i:9"><svg class="bg" viewBox="0 0 240 70" preserveAspectRatio="xMaxYMid slice" aria-hidden="true" fill="none" stroke="#B97044"><g fill="#B97044" fill-opacity=".35" stroke="none"><rect class="sd" x="110" y="12" width="100" height="9" rx="4.5"/><rect class="sd d2" x="130" y="31" width="90" height="9" rx="4.5"/><rect class="sd d3" x="100" y="50" width="110" height="9" rx="4.5"/></g><circle class="nd" cx="225" cy="16" r="3" fill="#B97044"/></svg><a class="lka" href="https://peerlist.io/iampandey" target="_blank" rel="noopener noreferrer"><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 21V3h6a5 5 0 0 1 0 10H7"/></svg></span><span class="tx"><b>Peerlist</b><small>peerlist.io/iampandey</small></span><svg class="ic ar" aria-hidden="true"><use href="#arrow"/></svg></a><button class="cp" type="button" data-u="https://peerlist.io/iampandey" aria-label="Copy Peerlist link"><svg class="ic" aria-hidden="true"><use href="#copy"/></svg></button></li>
+ </ul>
+</main>
+<div id="toast" role="status" aria-live="polite"></div>
+<script>
+(function(){
+ var $=function(s){return document.querySelector(s)},$$=function(s){return document.querySelectorAll(s)},tt;
+ function toast(m){var t=$("#toast");t.textContent=m;t.classList.add("on");clearTimeout(tt);tt=setTimeout(function(){t.classList.remove("on")},1800)}
+ function copy(txt,msg){if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(txt).then(function(){toast(msg)},function(){toast("Copy failed")});else{var a=document.createElement("textarea");a.value=txt;document.body.appendChild(a);a.select();try{document.execCommand("copy");toast(msg)}catch(e){toast("Copy failed")}a.remove()}}
+ $$(".cp").forEach(function(b){b.addEventListener("click",function(){copy(b.dataset.u,"Link copied")})});
+ $("#share").addEventListener("click",function(){var d={title:"UnOMspokn",text:"All the links of UnOMspokn",url:location.href};if(navigator.share)navigator.share(d).catch(function(){});else copy(location.href,"Page link copied")});
+ var chips=$$(".chips button"),rows=$$(".lk");
+ function count(){var n=0;rows.forEach(function(r){if(!r.hidden)n++});$("#count").textContent=n+" links"}
+ chips.forEach(function(c){c.addEventListener("click",function(){chips.forEach(function(x){x.setAttribute("aria-pressed",x===c)});rows.forEach(function(r){r.hidden=!(c.dataset.c==="all"||r.dataset.cat===c.dataset.c)});count()})});count();
+ $$("h1 i").forEach(function(e,i){e.style.setProperty("--i",i)});
+ if(!matchMedia("(prefers-reduced-motion:reduce)").matches&&matchMedia("(pointer:fine)").matches)addEventListener("pointermove",function(e){document.body.style.setProperty("--mx",e.clientX+"px");document.body.style.setProperty("--my",e.clientY+"px")});
+})();
+</script>
+</body>
+</html>
