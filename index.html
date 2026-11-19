@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UnOMspokn</title>
+<meta name="description" content="UnOMspokn is the personal digital space of Om Pandey, a software developer and content creator from Nepal: software solutions, AI automation, ideas and observations.">
+<meta name="theme-color" content="#171717">
+<meta name="color-scheme" content="dark">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="googlebot" content="index, follow">
+<meta name="bingbot" content="index, follow">
+<meta name="author" content="Om Pandey">
+<meta name="creator" content="Om Pandey">
+<meta name="publisher" content="UnOMspokn">
+<meta name="application-name" content="UnOMspokn">
+<meta name="apple-mobile-web-app-title" content="UnOMspokn">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="format-detection" content="telephone=no, address=no, email=no">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="keywords" content="UnOMspokn, Om Pandey, software developer Nepal, content creator Nepal, AI automation, software solutions, technology, personal journal">
+<meta name="language" content="English">
+<meta name="geo.region" content="NP">
+<meta name="geo.placename" content="Nepal">
+<meta name="rating" content="general">
+<link rel="canonical" href="https://omkumarpandey.com.np/">
+<link rel="icon" href="Logo.png" type="image/png">
+<link rel="shortcut icon" href="Logo.png" type="image/png">
+<link rel="apple-touch-icon" href="Logo.png">
+<meta property="og:title" content="UnOMspokn">
+<meta property="og:description" content="Unspoken thoughts. Unfiltered perspectives. A personal archive from Nepal.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="UnOMspokn">
+<meta property="og:url" content="https://omkumarpandey.com.np/">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://omkumarpandey.com.np/Logo.png">
+<meta property="og:image:alt" content="UnOMspokn logo">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="UnOMspokn">
+<meta name="twitter:description" content="Unspoken thoughts. Unfiltered perspectives. A personal archive from Nepal.">
+<meta name="twitter:image" content="https://omkumarpandey.com.np/Logo.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"UnOMspokn","url":"https://omkumarpandey.com.np/","inLanguage":"en","description":"The personal digital journal of Om Pandey, a software developer from Nepal."},{"@type":"Person","name":"Om Pandey","alternateName":"UnOMspokn","jobTitle":"Software Developer and Content Creator","sameAs":["https://www.facebook.com/UnOMspokn/","https://www.tiktok.com/@unomspokn","https://www.instagram.com/unomspokn/"],"email":"mailto:admin@omkumarpandey.com.np","image":"https://omkumarpandey.com.np/Logo.png","nationality":{"@type":"Country","name":"Nepal"},"address":{"@type":"PostalAddress","addressCountry":"NP"},"knowsAbout":["Software development","AI automation","Content creation","ERP systems","Technology"]}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400&family=Manrope:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,400..900;1,9..144,300..700&display=swap" rel="stylesheet">
+<noscript><style>#loader{display:none}body.loading{overflow:auto}</style></noscript>
+<style>
+:root{--bg:#171717;--cu:#B97044;--tx:#F1EEE9;--mu:#A5A19B;--sf:#292725;--ac:#3A302B;--serif:"Fraunces",Georgia,serif;--sans:"Manrope",system-ui,sans-serif;--mono:"DM Mono",ui-monospace,monospace;--pad:clamp(1.25rem,5vw,5rem)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--tx);font:400 1.0625rem/1.7 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--cu);outline-offset:4px}
+::selection{background:var(--cu);color:var(--bg)}
+section{padding:clamp(5rem,11vw,9rem) var(--pad);position:relative}
+.label{font:400 .75rem/1.4 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--cu)}
+.meta{font:400 .75rem/1.6 var(--mono);letter-spacing:.06em;color:var(--mu)}
+.i{width:1.1em;height:1.1em;stroke:currentColor;fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+#progress{position:fixed;left:0;top:0;height:2px;width:100%;background:var(--cu);transform:scaleX(0);transform-origin:0 50%;z-index:70}
+#ring{position:fixed;left:0;top:0;width:34px;height:34px;margin:-17px 0 0 -17px;border:1px solid var(--cu);border-radius:50%;pointer-events:none;z-index:60;opacity:0;transition:width .25s,height .25s,margin .25s,background .25s,opacity .3s}
+#ring.on{opacity:.9}#ring.big{width:70px;height:70px;margin:-35px 0 0 -35px;background:rgba(185,112,68,.15)}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+@keyframes rot{to{transform:rotate(360deg)}}
+@keyframes pulse{50%{transform:scale(1.15);opacity:.6}}
+@keyframes dash{to{stroke-dashoffset:-20}}
+.spin,.ring{transform-origin:50% 50%;transform-box:fill-box;animation:rot 30s linear infinite}
+.pulse{transform-origin:50% 50%;transform-box:fill-box;animation:pulse 4s ease-in-out infinite}
+.scan{animation:dash 3s linear infinite}
+
+/* scrollbar */
+html{scrollbar-width:thin;scrollbar-color:var(--cu) var(--bg)}
+::-webkit-scrollbar{width:10px;height:10px}
+::-webkit-scrollbar-track{background:var(--bg);border-left:1px solid var(--sf)}
+::-webkit-scrollbar-thumb{background:var(--cu);border:2px solid var(--bg);border-radius:0}
+::-webkit-scrollbar-thumb:hover{background:#d08a5c}
+/* loader */
+body.loading{overflow:hidden}
+.ld{position:fixed;inset:0;z-index:100;background:var(--bg);display:flex;flex-direction:column;justify-content:center;padding:0 var(--pad);transition:transform 1s cubic-bezier(.76,0,.24,1)}
+.ld.out{transform:translateY(-100%)}
+.ld h1,.ld .fill{font:900 clamp(3.2rem,16.8vw,17rem)/.86 var(--serif);letter-spacing:-.04em;white-space:nowrap}
+.ld h1{color:transparent;-webkit-text-stroke:clamp(1px,.14vw,2px) var(--tx)}
+.ld .o{font-style:italic;font-weight:400;color:var(--cu);-webkit-text-stroke:0}
+.ldn{position:relative}
+.ld .fill{position:absolute;left:0;top:0;color:var(--tx);clip-path:inset(calc(100% - var(--p,0%)) 0 0 0);pointer-events:none}
+.ld .bt{display:flex;justify-content:space-between;align-items:end;gap:1rem}
+.ld .pct{font:400 clamp(2rem,6vw,4.5rem)/1 var(--mono);color:var(--cu)}
+.ld .ln{height:1px;background:var(--sf);margin-bottom:1rem}.ld .ln i{display:block;height:100%;width:var(--p,0%);background:var(--cu)}
+.loading .cover .ch i,.loading .top,.loading .foot{animation-play-state:paused}
+/* devtools notice */
+#dtmsg{display:none;position:fixed;inset:0;z-index:200;background:var(--bg);flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:2rem;gap:1.2rem}
+#dtmsg p.q{font:italic 500 clamp(1.8rem,5vw,4rem)/1.1 var(--serif);max-width:18ch}
+html.dt #dtmsg{display:flex}html.dt main,html.dt footer,html.dt #loader{visibility:hidden}html.dt body{overflow:hidden}
+/* chapter layout */
+.ch2{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(2rem,6vw,6rem);max-width:1360px;margin:0 auto}
+.stick{position:sticky;top:3rem;align-self:start}
+.num{font:900 clamp(5rem,12vw,10rem)/.8 var(--serif);color:transparent;-webkit-text-stroke:1px var(--cu);display:block;margin-bottom:1.5rem}
+.stick h2{font:500 clamp(2rem,4vw,3.4rem)/1.05 var(--serif);letter-spacing:-.02em;margin-top:.8rem}
+.stick h2 em{font-weight:400}
+
+/* hero */
+.cover{min-height:100svh;padding:1.4rem var(--pad) 3rem;display:grid;grid-template-rows:1fr auto;gap:1rem;background:radial-gradient(520px circle at var(--mx,75%) var(--my,60%),rgba(185,112,68,.14),transparent 62%)}
+.top{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;animation:fade 1.4s 1.4s both}
+@keyframes fade{from{opacity:0}}
+.cover h1{color:transparent;-webkit-text-stroke:clamp(1px,.14vw,2px) var(--tx);font:900 clamp(3.2rem,16.8vw,17rem)/.86 var(--serif);letter-spacing:-.04em;margin:clamp(1rem,4vw,3rem) 0 clamp(1.5rem,4vw,3rem);white-space:nowrap}
+.cover h1 .o{font-style:italic;font-weight:400;color:var(--cu);-webkit-text-stroke:0}
+.cover h1 .o{position:relative;isolation:isolate}
+.dr{stroke-dasharray:1;stroke-dashoffset:0}
+@keyframes draw{from{stroke-dashoffset:1}}
+.stage{display:flex;flex-direction:column;justify-content:center}
+.foot{display:flex;justify-content:space-between;align-items:end;gap:2rem;flex-wrap:wrap;animation:fade 1.4s 1.6s both}
+.foot p.big{font:italic 500 clamp(1.3rem,2.4vw,2rem)/1.3 var(--serif);max-width:26ch}
+.wave{display:block;width:100%;height:clamp(40px,7vw,90px);overflow:visible}
+.wave path{stroke-width:1}.wave .dr{animation:draw 3s 1.8s ease-out backwards}
+.orb{position:absolute;left:50%;top:48%;width:1.75em;height:1.75em;transform:translate(-50%,-50%);z-index:-1;pointer-events:none;animation:logoIn 1.6s 1.4s cubic-bezier(.2,.7,.2,1) both}
+.o img{position:absolute;left:50%;top:48%;transform:translate(-50%,-50%);height:.95em;width:auto;max-width:1.5em;object-fit:contain;z-index:2;filter:drop-shadow(0 0 18px rgba(185,112,68,.35));pointer-events:none;animation:logoIn 1.6s 1.4s cubic-bezier(.2,.7,.2,1) both}
+@keyframes logoIn{from{opacity:0;scale:.55}}
+.loading .o img{animation-play-state:paused}
+.ch{display:inline-block;overflow:hidden;vertical-align:top;padding:.14em .04em 0;margin:-.14em -.04em 0}
+.ch i{display:inline-block;font-style:inherit;transform:translateY(110%);animation:up 1.2s calc(var(--i)*70ms + .2s) cubic-bezier(.2,.7,.2,1) forwards;transition:color .3s}
+.ch:hover i{color:var(--tx)}.o .ch:hover i{color:var(--tx)}
+@keyframes up{to{transform:none}}
+.lower{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,4fr) minmax(0,4fr);gap:clamp(2rem,4vw,4rem);align-items:start;animation:fade 1.4s 1.6s both}
+.toc{list-style:none}
+.toc a{display:grid;grid-template-columns:2.6rem 1fr;gap:.5rem;padding:.55rem 0;border-top:1px solid var(--sf);text-decoration:none;transition:padding .3s,color .3s}
+.toc a:hover{padding-left:.8rem;color:var(--cu)}
+.toc b{font:400 .75rem/1.9 var(--mono);color:var(--cu)}.toc span{font:500 1.05rem/1.35 var(--serif)}
+.intro{color:var(--mu);margin-top:1.4rem;max-width:34rem}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:1.1rem 2rem;margin-top:1.8rem;padding-top:1.4rem;border-top:1px solid var(--sf)}
+.facts dd{font:500 1.1rem var(--serif)}
+.band{overflow:hidden;white-space:nowrap;border-block:1px solid var(--sf);padding:.8rem 0;margin:1.5rem calc(var(--pad)*-1) 0}
+.band div{display:inline-flex;animation:mq 45s linear infinite}
+.band span{font:400 .8rem var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--mu);padding-right:2rem}
+.band span::after{content:"/";color:var(--cu);margin-left:2rem}
+.lower p.big{font:italic 500 clamp(1.5rem,3vw,2.6rem)/1.25 var(--serif);max-width:24ch}
+.scroll{display:inline-flex;align-items:center;gap:.8rem;text-decoration:none;margin-top:2.2rem}
+.scroll .bar{width:1px;height:3.2rem;background:var(--sf);position:relative;overflow:hidden}
+.scroll .bar::after{content:"";position:absolute;left:0;top:-100%;width:100%;height:100%;background:var(--cu);animation:drip 2.4s infinite}
+@keyframes drip{to{top:100%}}
+.mark{margin:0 0 2.2rem;background:var(--sf);border-top:2px solid var(--cu);padding:1.2rem;display:flex;align-items:center;justify-content:center;min-height:9rem;max-height:14rem;overflow:hidden;position:relative}
+.mark::after{content:"";position:absolute;right:0;bottom:0;width:38%;height:3px;background:var(--cu);transform-origin:100% 50%;animation:grow 1.6s 2s cubic-bezier(.2,.7,.2,1) both}
+@keyframes grow{from{transform:scaleX(0)}}
+.mark img{max-width:100%;max-height:11.5rem;width:auto;height:auto;object-fit:contain;display:block}
+.draft{background:var(--sf);border-top:2px solid var(--cu);padding:1.2rem 1.4rem 1.6rem;transform:rotate(-1.2deg);box-shadow:14px 14px 0 var(--ac);transition:transform .5s}
+.draft:hover{transform:rotate(0)}
+.draft header{display:flex;justify-content:space-between;margin-bottom:1.1rem;padding-bottom:.7rem;border-bottom:1px solid #3d3a37}
+.draft .ln{font:400 clamp(.95rem,1.3vw,1.1rem)/1.6 var(--mono);color:var(--tx);min-height:1.6em;display:flex;gap:.8rem}
+.draft .ln b{font-weight:400;color:var(--cu);flex:none}
+.caret{display:inline-block;width:.55ch;height:1.1em;background:var(--cu);vertical-align:-.2em;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.red{background:var(--cu);color:transparent;cursor:help;transition:color .3s,background .3s;padding:0 .2ch}
+.red:hover,.red:focus{background:transparent;color:var(--cu);outline:0}
+
+/* I person */
+.w{opacity:.25;transition:opacity .5s}.w.lit{opacity:1}
+.person .body p{margin-bottom:1.5rem;color:var(--mu);max-width:38rem}
+.person .body p.wl{font:400 clamp(1.5rem,2.8vw,2.3rem)/1.4 var(--serif);color:var(--tx);max-width:30ch}
+.person .body p.wl::first-letter{float:left;font:900 5.4rem/.8 var(--serif);color:var(--cu);padding:.35rem .6rem 0 0}
+
+/* II do */
+.cells{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid #3d3a37;border-left:1px solid #3d3a37}
+.cell{padding:2.2rem 2rem 2.6rem;border-right:1px solid #3d3a37;border-bottom:1px solid #3d3a37;position:relative;overflow:hidden;transition:background .4s}
+.cell::before{content:"";position:absolute;left:0;bottom:0;height:3px;width:100%;background:var(--cu);transform:scaleX(0);transform-origin:0 50%;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.cell:hover{background:var(--ac)}.cell:hover::before{transform:scaleX(1)}
+.cell h3{font:500 clamp(1.5rem,2.4vw,2.1rem)/1.15 var(--serif);margin:3rem 0 .9rem}
+.cell p{color:var(--mu)}
+.do{background:var(--sf)}
+
+/* III creator */
+.creator{background:var(--bg)}.cwrap{max-width:1360px;margin:0 auto}
+.chead{display:flex;justify-content:space-between;align-items:flex-end;gap:3rem;flex-wrap:wrap;margin-bottom:4rem}
+.chead h2{font:500 clamp(2.4rem,6vw,5.5rem)/1 var(--serif);letter-spacing:-.03em;max-width:14ch;margin:1rem 0}
+.chead h2 em{font-weight:400;color:var(--cu)}
+.cp{color:var(--mu);max-width:34rem}
+.rec{width:clamp(9rem,18vw,15rem);height:auto;overflow:visible}
+.chead.in .rec .dr{animation:draw 2s .3s ease-out backwards}
+.eqb{transform-origin:50% 100%;transform-box:fill-box;animation:eqb 1.2s var(--d) ease-in-out infinite}
+@keyframes eqb{50%{transform:scaleY(2.6)}}
+.feeds{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:2rem}
+.feed{border-top:2px solid var(--cu);background:var(--sf);display:flex;flex-direction:column}
+.feed header{display:flex;align-items:center;gap:1rem;padding:1.2rem 1.4rem}
+.feed h3{font:500 1.6rem/1 var(--serif)}
+.pf{width:2.6rem;height:2.6rem;stroke:var(--cu);fill:none;stroke-width:1.3;flex:none}
+.dotb{transform-box:fill-box;animation:dotb 1.2s var(--d) ease-in-out infinite}
+@keyframes dotb{50%{transform:translateY(-3px)}}
+.emb{min-height:480px;background:var(--ac);display:flex;align-items:flex-start;justify-content:center;overflow:hidden;position:relative}
+.emb .ph{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:1.5rem}
+.emb iframe,.emb blockquote{position:relative;z-index:1;border:0;max-width:100%;display:block;margin:0}
+.go{display:flex;justify-content:space-between;align-items:center;padding:1.1rem 1.4rem;text-decoration:none;font:400 .8rem var(--mono);letter-spacing:.1em;text-transform:uppercase;transition:background .3s,color .3s}
+.go:hover{background:var(--cu);color:var(--bg)}
+.soc{display:flex;flex-wrap:wrap;gap:.5rem 2rem;margin-top:2.5rem}
+.soc a{font:400 .8rem var(--mono);letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:var(--mu);border-bottom:1px solid var(--cu);padding-bottom:3px;transition:color .3s}
+.soc a:hover{color:var(--cu)}
+/* III tech (unused) */
+.mq{overflow:hidden;white-space:nowrap;margin:0 calc(var(--pad)*-1)}
+.mq div{display:inline-flex;animation:mq 50s linear infinite}
+.mq.b div{animation-direction:reverse;animation-duration:60s}
+.mq span{font:900 clamp(3rem,9vw,8rem)/1.15 var(--serif);letter-spacing:-.02em;padding-right:.5em}
+.mq span::after{content:"/";font:400 .3em var(--mono);color:var(--cu);margin-left:.5em;vertical-align:middle}
+.mq.b span{color:transparent;-webkit-text-stroke:1px var(--cu)}
+@keyframes mq{to{transform:translateX(-50%)}}
+.tgroups{margin-top:5rem}
+.trow{display:grid;grid-template-columns:12rem 1fr;gap:1rem;padding:1.6rem 0;border-top:1px solid var(--sf)}
+.trow ul{list-style:none;display:flex;flex-wrap:wrap;gap:.6rem}
+.trow li{border:1px solid #3d3a37;padding:.3rem .95rem;font:400 .9rem var(--sans);transition:.25s}
+.trow li:hover{background:var(--cu);border-color:var(--cu);color:var(--bg);transform:translateY(-3px)}
+
+/* IV beyond */
+.beyond{background:var(--tx);color:var(--bg)}
+.beyond .label{color:#8a4c26}
+.beyond h2{font:italic 400 clamp(2.6rem,8vw,7rem)/.95 var(--serif);letter-spacing:-.03em;max-width:13ch;margin:1.2rem 0 4rem}
+.acc{display:flex;height:30rem;border-top:1px solid #cfc9c0;border-bottom:1px solid #cfc9c0}
+.pn{flex:1;min-width:0;border-left:1px solid #cfc9c0;padding:1.6rem;overflow:hidden;cursor:pointer;transition:flex .7s cubic-bezier(.2,.7,.2,1),background .4s;display:flex;flex-direction:column;justify-content:space-between}
+.pn:last-child{border-right:1px solid #cfc9c0}
+.pn.on{flex:3.2;background:#e8e3db}
+.pn h3{font:700 clamp(1.4rem,2.4vw,2.2rem)/1.15 var(--serif);margin:.5rem 0}
+.pn p.t{color:#4a4640;max-width:24rem;opacity:0;transform:translateY(12px);transition:.5s .15s}
+.pn.on p.t{opacity:1;transform:none}
+.pn:not(.on) h3{writing-mode:vertical-rl;transform:rotate(180deg);align-self:flex-start}
+.gl{width:3rem;height:3rem;stroke:#8a4c26;fill:none;stroke-width:1.3;display:block}
+.sway{transform-origin:50% 50%;transform-box:fill-box;animation:sway 6s ease-in-out infinite}
+@keyframes sway{50%{transform:scaleX(.2)}}
+
+/* V journal */
+.cats{display:flex;flex-direction:column;gap:.4rem;margin-top:2rem;align-items:flex-start}
+.cats button{background:none;border:0;border-left:2px solid var(--sf);color:var(--mu);font:400 .8rem var(--mono);padding:.4rem 0 .4rem 1rem;cursor:pointer;text-align:left;transition:.25s}
+.cats button:hover{color:var(--tx);border-color:var(--cu)}
+.cats button[aria-pressed=true]{color:var(--cu);border-color:var(--cu);padding-left:1.5rem}
+.feat{border-top:2px solid var(--cu)}
+.cov{aspect-ratio:16/8;background:var(--ac);display:flex;align-items:flex-end;gap:.4%;padding:0 1.5rem;overflow:hidden;margin-top:1.2rem}
+.eq{flex:1;background:var(--cu);height:100%;transform:scaleY(.12);transform-origin:50% 100%;animation:eq 2.4s var(--d) ease-in-out infinite;opacity:.85}
+@keyframes eq{50%{transform:scaleY(var(--h))}}
+.feat h3{font:700 clamp(2rem,4vw,3.4rem)/1.08 var(--serif);letter-spacing:-.02em;margin:1.5rem 0 1rem}
+.feat p.d{color:var(--mu);max-width:38rem}
+.list{margin-top:3rem;counter-reset:a}
+.list article{display:grid;grid-template-columns:3rem 1fr auto;gap:1rem;align-items:baseline;padding:1.5rem 0;border-top:1px solid var(--sf);counter-increment:a;transition:padding .4s}
+.list article::before{content:counter(a,decimal-leading-zero);font:400 .8rem var(--mono);color:var(--cu)}
+.list article:hover{padding-left:1rem}.list article:hover h3{color:var(--cu)}
+.list h3{font:500 clamp(1.25rem,2vw,1.7rem)/1.25 var(--serif);transition:color .3s}
+.list .meta{white-space:nowrap}
+[hidden]{display:none!important}
+
+/* VI philosophy */
+.phil{background:var(--bg);padding-block:clamp(5rem,11vw,9rem)}
+.rows{list-style:none;border-bottom:1px solid var(--sf)}
+.row{display:grid;grid-template-columns:1fr auto;align-items:center;gap:2rem;padding:clamp(1.2rem,3vw,2.4rem) 0;border-top:1px solid var(--sf);position:relative;overflow:hidden;color:var(--tx);transition:opacity .9s,transform .9s,color .5s,padding .5s}
+.row::before{content:"";position:absolute;inset:0;background:var(--cu);transform:translateY(101%);transition:transform .6s cubic-bezier(.7,0,.2,1)}
+.row>*{position:relative}
+.row .tx{font:italic 400 clamp(2.4rem,8.5vw,8rem)/1.05 var(--serif);letter-spacing:-.03em}
+.row:nth-child(even) .tx{color:transparent;-webkit-text-stroke:1px var(--tx);transition:color .5s}
+.row .pi{width:clamp(2.6rem,6vw,4.5rem);height:clamp(2.6rem,6vw,4.5rem);stroke:var(--cu);color:var(--cu);transition:stroke .5s,color .5s}
+.row:hover{color:var(--bg);padding-left:1.5rem}.row:hover::before{transform:none}
+.row:hover .pi{stroke:var(--bg);color:var(--bg)}
+.row:nth-child(even):hover .tx{color:var(--bg);-webkit-text-stroke:0}
+.bld{transform-origin:50% 100%;transform-box:fill-box;animation:bld 2.6s var(--d) ease-in-out infinite}
+@keyframes bld{50%{transform:scaleY(.55)}}
+.orbit{position:absolute;left:50%;top:50%;width:min(90vw,900px);transform:translate(-50%,-50%)}
+.phil>*:not(.orbit){position:relative;z-index:1}
+.phil blockquote{font:italic 400 clamp(2.4rem,7.6vw,7rem)/1.05 var(--serif);letter-spacing:-.03em;margin:2rem auto 0;max-width:14ch}
+.phil blockquote span{display:block;opacity:0;transform:translateY(40px);filter:blur(6px);transition:opacity 1.1s,transform 1.1s,filter 1.1s}
+.phil blockquote.in span{opacity:1;transform:none;filter:none}
+.phil blockquote span:nth-child(2){transition-delay:.6s;color:transparent;-webkit-text-stroke:1px var(--cu)}
+.phil blockquote span:nth-child(3){transition-delay:1.2s}
+.phil blockquote span:nth-child(4){transition-delay:1.8s;color:var(--cu)}
+
+/* VII contact */
+.contact{min-height:90svh;display:flex;flex-direction:column;justify-content:center}
+.contact h2{font:900 clamp(3rem,11vw,10.5rem)/.9 var(--serif);letter-spacing:-.04em;max-width:11ch;margin-top:1.5rem}
+.mail{display:inline-block;margin-top:3.5rem;font:500 clamp(1.1rem,3.4vw,2.6rem) var(--serif);text-decoration:none;word-break:break-all;background:linear-gradient(var(--cu),var(--cu)) 0 100%/100% 2px no-repeat;padding-bottom:.4rem;transition:background-size .5s,color .5s}
+.mail:hover{background-size:100% 100%;color:var(--bg)}
+.mail .arrow{display:inline-block;animation:nudge 2.2s ease-in-out infinite}
+@keyframes nudge{50%{transform:translate(3px,-3px)}}
+.copy{background:none;border:1px solid var(--sf);color:var(--mu);padding:.6rem 1.1rem;margin-top:1.8rem;cursor:pointer;transition:.25s}
+.copy:hover{border-color:var(--cu);color:var(--tx)}
+footer{padding:2rem var(--pad);border-top:1px solid var(--sf);display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+@media(max-width:900px){
+ .mark{max-height:12rem}
+ .ch2,.lower{display:block}.lower>*+*{margin-top:2.5rem}.stick{position:static;margin-bottom:2.5rem}.num{font-size:5rem;margin-bottom:1rem}
+ .draft{margin-top:3rem}.cells{grid-template-columns:1fr}.trow{grid-template-columns:1fr}
+ .acc{flex-direction:column;height:auto}.pn,.pn.on{flex:none;background:none;border-left:0;border-right:0;border-top:1px solid #cfc9c0;padding:1.6rem 0}
+ .pn p.t{opacity:1;transform:none}.pn:not(.on) h3{writing-mode:horizontal-tb;transform:none}
+ .list article{grid-template-columns:2rem 1fr}.list .meta{grid-column:2}
+ #ring{display:none}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.ch i{transform:none}.w{opacity:1!important}.phil blockquote span{opacity:1;transform:none;filter:none}.eq{transform:scaleY(var(--h))}}
+</style>
+</head>
+<body class="loading">
+<div class="ld" id="loader" role="status" aria-label="Loading UnOMspokn">
+ <div class="ldn"><h1 class="ld-base" aria-hidden="true">Un<span class="o">OM</span>spokn</h1><div class="fill" aria-hidden="true">Un<span class="o">OM</span>spokn</div></div>
+</div>
+<div id="dtmsg" role="alert"><p class="label">Reading paused</p><p class="q">Some things are meant to stay unspoken.</p><p class="meta">Close the developer tools to continue reading.</p></div>
+<div id="progress" aria-hidden="true"></div><div id="ring" aria-hidden="true"></div>
+<main>
+
+<header class="cover" id="top">
+ <div class="stage">
+  <h1 aria-label="UnOMspokn">Un<span class="o"><svg class="orb" viewBox="0 0 200 200" aria-hidden="true" fill="none" stroke="#B97044" stroke-width=".6"><circle class="ring" cx="100" cy="100" r="94" stroke-dasharray="2 8"/><circle class="ring" style="animation-direction:reverse;animation-duration:45s" cx="100" cy="100" r="78" stroke-dasharray="36 14" stroke-opacity=".5"/><circle class="pulse" cx="100" cy="100" r="3" fill="#B97044"/></svg><img src="Logo.png" alt="" width="200" height="200" decoding="async" onerror="this.remove()">OM</span>spokn</h1>
+  <svg class="wave" viewBox="0 0 1200 80" preserveAspectRatio="none" aria-hidden="true" fill="none" stroke="#B97044"><path class="dr" pathLength="1" vector-effect="non-scaling-stroke" d="M0 40C100 0 200 0 300 40S500 80 600 40S800 0 900 40S1100 80 1200 40"/><path class="scan" vector-effect="non-scaling-stroke" stroke-opacity=".5" stroke-dasharray="2 10" d="M0 40C100 80 200 80 300 40S500 0 600 40S800 80 900 40S1100 0 1200 40"/></svg>
+ </div>
+ <div class="foot">
+  <p class="big">Unspoken thoughts. Unfiltered perspectives. A curious mind exploring everything in between.</p>
+  <a class="scroll meta" href="#person"><span class="bar"></span>Begin reading</a>
+ </div>
+</header>
+
+<section class="person" id="person">
+ <div class="ch2">
+  <div class="stick rv"><span class="num" aria-hidden="true">I</span><p class="label">The person behind the name</p><h2>Om Pandey</h2></div>
+  <div class="body rv">
+   <p class="wl">I'm Om Pandey, a software developer from Nepal with a curiosity that extends far beyond the screen.</p>
+   <p>I spend my time building software, understanding systems, exploring technology and questioning how things work.</p>
+   <p>Some days are about solving engineering problems. Others are about discovering an idea, following a story or looking at the world from a different perspective.</p>
+   <p>This space is where those different parts of me come together.</p>
+   <p>I also create content. On Facebook, TikTok and Instagram I share what I notice and what I make, as UnOMspokn.</p>
+   <p class="meta">Software developer / Content creator / Independent thinker</p>
+  </div>
+ </div>
+</section>
+
+<section class="do" id="do">
+ <div class="ch2">
+  <div class="stick rv"><span class="num" aria-hidden="true">II</span><p class="label">What I do</p><h2>Five years of building, supporting and <em>making sense of systems.</em></h2></div>
+  <div class="cells">
+   <div class="cell rv"><span class="meta">01</span><h3>Content creation</h3><p>Creating and posting content on Facebook, TikTok and Instagram, sharing ideas and perspectives as UnOMspokn.</p></div>
+   <div class="cell rv"><span class="meta">02</span><h3>AI &amp; automation</h3><p>Building AI-driven automation that takes repetitive work off people's hands. It is where most of my software work lives.</p></div>
+   <div class="cell rv"><span class="meta">03</span><h3>Software solutions</h3><p>Turning ideas into working software: practical web applications and backend systems that solve real problems.</p></div>
+   <div class="cell rv"><span class="meta">04</span><h3>Business systems &amp; IT</h3><p>ERP, accounting systems, deployment, databases and technical support, the real-world systems work behind the code.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="creator" id="content">
+ <div class="cwrap">
+  <div class="chead rv">
+   <div><span class="num" aria-hidden="true">III</span><p class="label">Content creator</p><h2>I build software. I also <em>make content.</em></h2><p class="cp">I actively post on Facebook, TikTok and Instagram as UnOMspokn. This is where it lives.</p></div>
+   <svg class="rec" viewBox="0 0 160 120" aria-hidden="true" fill="none" stroke="#B97044" stroke-width="1.5"><path class="dr" pathLength="1" d="M8 30V8h22M130 8h22v22M152 90v22h-22M30 112H8V90"/><circle class="pulse" cx="80" cy="60" r="26" stroke-opacity=".4"/><circle class="blink" cx="80" cy="60" r="9" fill="#B97044" stroke="none"/><g fill="#B97044" stroke="none"><rect class="eqb" style="--d:0s" x="50" y="96" width="4" height="12"/><rect class="eqb" style="--d:.25s" x="60" y="96" width="4" height="12"/><rect class="eqb" style="--d:.5s" x="70" y="96" width="4" height="12"/><rect class="eqb" style="--d:.15s" x="80" y="96" width="4" height="12"/><rect class="eqb" style="--d:.4s" x="90" y="96" width="4" height="12"/><rect class="eqb" style="--d:.1s" x="100" y="96" width="4" height="12"/></g></svg>
+  </div>
+  <div class="feeds">
+   <article class="feed rv"><header><svg class="pf" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 8h36v24H20l-9 8v-8H6z"/><circle class="dotb" style="--d:0s" cx="16" cy="20" r="2" fill="#B97044"/><circle class="dotb" style="--d:.2s" cx="24" cy="20" r="2" fill="#B97044"/><circle class="dotb" style="--d:.4s" cx="32" cy="20" r="2" fill="#B97044"/></svg><div><h3>Facebook</h3><p class="meta">facebook.com/UnOMspokn</p></div></header>
+    <div class="emb" data-t="fb" data-n="Facebook" data-u="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2FUnOMspokn%2F&amp;tabs=timeline&amp;width=340&amp;height=560&amp;small_header=true&amp;adapt_container_width=true&amp;hide_cover=false&amp;show_facepile=false" data-h="560" data-w="340"><p class="ph meta">Loading feed. If it does not appear, open it on Facebook.</p></div>
+    <a class="go" href="https://www.facebook.com/UnOMspokn/" target="_blank" rel="noopener">Open on Facebook <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a></article>
+   <article class="feed rv"><header><svg class="pf" viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="8" width="36" height="32" rx="3"/><path d="M20 17l12 7-12 7z" fill="#B97044" fill-opacity=".3"/><circle class="pulse" cx="24" cy="24" r="16" stroke-opacity=".4"/></svg><div><h3>TikTok</h3><p class="meta">@unomspokn</p></div></header>
+    <div class="emb" data-t="tt" data-n="TikTok" data-u="https://www.tiktok.com/@unomspokn" data-h="560"><p class="ph meta">Loading feed. If it does not appear, open it on TikTok.</p></div>
+    <a class="go" href="https://www.tiktok.com/@unomspokn" target="_blank" rel="noopener">Open on TikTok <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a></article>
+   <article class="feed rv"><header><svg class="pf" viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="6" width="36" height="36" rx="9"/><circle class="ring" cx="24" cy="24" r="9" stroke-dasharray="3 3"/><circle class="pulse" cx="24" cy="24" r="3" fill="#B97044"/><circle cx="34" cy="14" r="1.5" fill="#B97044"/></svg><div><h3>Instagram</h3><p class="meta">@unomspokn</p></div></header>
+    <div class="emb" data-t="ig" data-n="Instagram" data-u="https://www.instagram.com/unomspokn/embed" data-h="560"><p class="ph meta">Loading feed. If it does not appear, open it on Instagram.</p></div>
+    <a class="go" href="https://www.instagram.com/unomspokn/" target="_blank" rel="noopener">Open on Instagram <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a></article>
+  </div>
+ </div>
+</section>
+
+<section class="beyond" id="beyond">
+ <div style="max-width:1360px;margin:0 auto">
+  <p class="label rv">IV / Beyond the code</p>
+  <h2 class="rv">There is a person behind the screen.</h2>
+  <div class="acc rv">
+   <div class="pn on" tabindex="0"><svg class="gl" viewBox="0 0 48 48" aria-hidden="true"><g class="spin"><ellipse cx="24" cy="24" rx="20" ry="8"/><ellipse cx="24" cy="24" rx="20" ry="8" transform="rotate(60 24 24)"/><ellipse cx="24" cy="24" rx="20" ry="8" transform="rotate(120 24 24)"/></g><circle class="pulse" cx="24" cy="24" r="3" fill="#8a4c26"/></svg><div><p class="label">Technology</p><h3>Technology &amp; future</h3><p class="t">Following developments in AI, computing, digital products and technological change.</p></div></div>
+   <div class="pn" tabindex="0"><svg class="gl" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="18"/><path d="M6 24h36" stroke-opacity=".5"/><ellipse class="sway" cx="24" cy="24" rx="9" ry="18"/></svg><div><p class="label">World</p><h3>World &amp; society</h3><p class="t">Reading about global developments, geopolitics, current affairs and the changing world.</p></div></div>
+   <div class="pn" tabindex="0"><svg class="gl" viewBox="0 0 48 48" aria-hidden="true"><circle class="ring" cx="24" cy="24" r="18" stroke-dasharray="2 6"/><circle class="pulse" cx="24" cy="24" r="6" fill="#8a4c26"/></svg><div><p class="label">Ideas</p><h3>Ideas &amp; observations</h3><p class="t">Questioning assumptions, documenting thoughts and sharing perspectives.</p></div></div>
+   <div class="pn" tabindex="0"><svg class="gl" viewBox="0 0 48 48" aria-hidden="true"><path class="scan" d="M6 38C14 10 26 44 42 10" stroke-dasharray="3 5"/><circle cx="6" cy="38" r="2.5"/><circle class="pulse" cx="42" cy="10" r="3" fill="#8a4c26"/></svg><div><p class="label">Travel</p><h3>Travel &amp; experiences</h3><p class="t">Exploring places, documenting journeys and appreciating everyday experiences.</p></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="journal" id="journal">
+ <div class="ch2">
+  <div class="stick rv"><span class="num" aria-hidden="true">V</span><p class="label">The personal journal</p><h2>Notes, essays and <em>unspoken things.</em></h2>
+   <div class="cats" role="group" aria-label="Filter journal by category"><button aria-pressed="true" data-c="all">All</button><button aria-pressed="false" data-c="Technology">Technology</button><button aria-pressed="false" data-c="AI &amp; Innovation">AI &amp; Innovation</button><button aria-pressed="false" data-c="News &amp; World">News &amp; World</button><button aria-pressed="false" data-c="Ideas &amp; Perspectives">Ideas &amp; Perspectives</button><button aria-pressed="false" data-c="Personal Notes">Personal Notes</button></div>
+   <p class="meta" style="margin-top:2rem">Sample headlines. Nothing here has been published yet.</p></div>
+  <div>
+   <article class="feat rv" data-cat="Technology"><div class="cov" id="cov" aria-hidden="true"></div><p class="label" style="margin-top:1.5rem">Featured / Technology</p><h3>The Future of Software Is Changing Faster Than We Think</h3><p class="d">A sample lead story. This space is reserved for a long-form piece on how the craft of building software is shifting and what it means for the people doing it.</p></article>
+   <div class="list">
+    <article class="rv" data-cat="AI &amp; Innovation"><h3>Are We Becoming Too Dependent on Artificial Intelligence?</h3><span class="meta">AI &amp; Innovation</span></article>
+    <article class="rv" data-cat="Ideas &amp; Perspectives"><h3>What Happens When Everyone Can Build Software?</h3><span class="meta">Ideas &amp; Perspectives</span></article>
+    <article class="rv" data-cat="News &amp; World"><h3>Beyond the Headlines: Understanding the Bigger Picture</h3><span class="meta">News &amp; World</span></article>
+    <article class="rv" data-cat="Personal Notes"><h3>The Things We Notice But Rarely Talk About</h3><span class="meta">Personal Notes</span></article>
+   </div>
+   <p class="meta" id="empty" hidden style="margin-top:2rem">No sample entries in this category yet.</p>
+  </div>
+ </div>
+</section>
+
+<section class="phil" id="phil">
+ <div style="max-width:1360px;margin:0 auto">
+  <p class="label rv" style="margin-bottom:2rem">VI / Personal philosophy</p>
+  <ul class="rows">
+   <li class="row rv"><span class="tx">Stay curious.</span><svg class="pi" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke-width="1.3"><circle cx="24" cy="24" r="18"/><circle class="pulse" cx="24" cy="24" r="6" fill="currentColor"/></svg></li>
+   <li class="row rv"><span class="tx">Question the obvious.</span><svg class="pi" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke-width="1.3"><g class="spin"><rect x="9" y="9" width="30" height="30"/></g><circle cx="24" cy="24" r="3" fill="currentColor"/></svg></li>
+   <li class="row rv"><span class="tx">Build what matters.</span><svg class="pi" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke-width="1.3"><rect class="bld" style="--d:0s" x="6" y="28" width="10" height="14"/><rect class="bld" style="--d:.3s" x="19" y="18" width="10" height="24"/><rect class="bld" style="--d:.6s" x="32" y="8" width="10" height="34"/></svg></li>
+   <li class="row rv"><span class="tx">Never stop exploring.</span><svg class="pi" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke-width="1.3"><circle cx="24" cy="24" r="18"/><g class="spin" style="animation-duration:10s"><path d="M24 8l5 16-5 16-5-16z" fill="currentColor" fill-opacity=".25"/></g></svg></li>
+  </ul>
+ </div>
+</section>
+
+<section class="contact" id="contact">
+ <div style="max-width:1360px;margin:0 auto">
+  <p class="label rv">VII / Closing note</p>
+  <h2 class="rv">Some thoughts deserve a conversation.</h2>
+  <a class="mail rv" href="mailto:admin@omkumarpandey.com.np">admin@omkumarpandey.com.np <svg class="i arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+  <p class="soc rv"><a href="https://www.facebook.com/UnOMspokn/" target="_blank" rel="noopener">Facebook</a><a href="https://www.tiktok.com/@unomspokn" target="_blank" rel="noopener">TikTok</a><a href="https://www.instagram.com/unomspokn/" target="_blank" rel="noopener">Instagram</a></p>
+  <p><button class="copy meta" id="copy" type="button">Copy address</button> <span class="meta" id="cmsg" role="status"></span></p>
+ </div>
+</section>
+</main>
+<footer class="meta"><span>UnOMspokn / Om Pandey</span><span>Nepal</span><span id="yr"></span></footer>
+
+<script>
+(function(){
+ var rm=matchMedia("(prefers-reduced-motion:reduce)").matches,$=function(s){return document.querySelector(s)},$$=function(s){return document.querySelectorAll(s)};
+ $("#yr").textContent="\u00A9 "+new Date().getFullYear();
+ // progress
+ var bar=$("#progress"),tk=false;
+ function prog(){var h=document.documentElement.scrollHeight-innerHeight;bar.style.transform="scaleX("+(h>0?scrollY/h:0)+")";tk=false}
+ addEventListener("scroll",function(){if(!tk){tk=true;requestAnimationFrame(prog)}},{passive:true});prog();
+ // reveals
+ var els=$$(".rv");
+ if("IntersectionObserver" in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.12,rootMargin:"0px 0px -6% 0px"});els.forEach(function(e){io.observe(e)})}else els.forEach(function(e){e.classList.add("in")});
+ // headline letters
+ function split(root){var n=0;(function sp(el){Array.prototype.slice.call(el.childNodes).forEach(function(c){if(c.nodeType===3){var f=document.createDocumentFragment();c.textContent.split("").forEach(function(ch){var o=document.createElement("span");o.className="ch";o.setAttribute("aria-hidden","true");var i=document.createElement("i");i.textContent=ch;i.style.setProperty("--i",n++);o.appendChild(i);f.appendChild(o)});el.replaceChild(f,c)}else sp(c)})})(root)}split($(".cover h1"));split($(".ld-base"));
+ // word-lit
+ var wl=$(".wl");if(wl){var ws=wl.textContent.split(" ").map(function(w){var s=document.createElement("span");s.className="w";s.textContent=w;return s});wl.textContent="";ws.forEach(function(s){wl.appendChild(s);wl.appendChild(document.createTextNode(" "))});
+  function lit(){var r=wl.getBoundingClientRect(),p=Math.min(1,Math.max(0,(innerHeight*.85-r.top)/(r.height+innerHeight*.25)));ws.forEach(function(s,i){s.classList.toggle("lit",i/ws.length<p)})}addEventListener("scroll",lit,{passive:true});lit()}
+
+ // lazy-load social feeds
+ function load(el){if(el.dataset.done)return;el.dataset.done=1;var t=el.dataset.t,u=el.dataset.u;
+  if(t==="tt"){el.insertAdjacentHTML("beforeend",'<blockquote class="tiktok-embed" cite="'+u+'" data-unique-id="unomspokn" data-embed-type="creator" style="max-width:780px;min-width:288px"><section><a target="_blank" rel="noopener" href="'+u+'">@unomspokn</a></section></blockquote>');var sc=document.createElement("script");sc.async=true;sc.src="https://www.tiktok.com/embed.js";document.body.appendChild(sc)}
+  else{var f=document.createElement("iframe");f.src=u;f.title=el.dataset.n+" feed of UnOMspokn";f.loading="lazy";f.width=el.dataset.w||"100%";f.height=el.dataset.h;f.setAttribute("allow","encrypted-media");f.setAttribute("scrolling","no");f.referrerPolicy="strict-origin-when-cross-origin";el.appendChild(f)}}
+ var embs=$$(".emb");
+ if("IntersectionObserver" in window){var eo=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){load(e.target);eo.unobserve(e.target)}})},{rootMargin:"500px"});embs.forEach(function(e){eo.observe(e)})}else embs.forEach(load);
+ // accordion
+ var pns=$$(".pn");function on(p){pns.forEach(function(x){x.classList.toggle("on",x===p)})}
+ pns.forEach(function(p){["pointerenter","focus","click"].forEach(function(e){p.addEventListener(e,function(){on(p)})})});
+ // journal cover bars + filter
+ var cv=$("#cov");for(var b=0;b<46;b++){var d=document.createElement("div");d.className="eq";d.style.setProperty("--h",(.25+Math.abs(Math.sin(b*1.7))*.7).toFixed(2));d.style.setProperty("--d",(-b*.17).toFixed(2)+"s");cv.appendChild(d)}
+ var btns=$$(".cats button"),items=$$("[data-cat]");
+ btns.forEach(function(b){b.addEventListener("click",function(){btns.forEach(function(x){x.setAttribute("aria-pressed",x===b)});var c=b.dataset.c,k=0;items.forEach(function(i){var s=c==="all"||i.dataset.cat===c;i.hidden=!s;if(s)k++});$("#empty").hidden=k>0})});
+ // copy
+ $("#copy").addEventListener("click",function(){var m=$("#cmsg");if(navigator.clipboard)navigator.clipboard.writeText("admin@omkumarpandey.com.np").then(function(){m.textContent="Copied to clipboard"},function(){m.textContent="Copy failed. Select the address above."});else m.textContent="Select the address above to copy it.";setTimeout(function(){m.textContent=""},2500)});
+ // cursor ring + hero glow
+ if(!rm&&matchMedia("(pointer:fine)").matches){var rg=$("#ring"),x=0,y=0,tx=0,ty=0,hero=$(".cover");
+  addEventListener("pointermove",function(e){tx=e.clientX;ty=e.clientY;rg.classList.add("on");hero.style.setProperty("--mx",e.clientX+"px");hero.style.setProperty("--my",e.clientY+"px");rg.classList.toggle("big",!!e.target.closest("a,button,.pn,.red"))});
+  (function f(){x+=(tx-x)*.18;y+=(ty-y)*.18;rg.style.transform="translate("+x+"px,"+y+"px)";requestAnimationFrame(f)})()}
+ // loader
+ var ld=$("#loader"),bd=document.body;
+ function go(){ld.classList.add("out");bd.classList.remove("loading");setTimeout(function(){ld.remove()},1100)}
+ if(rm){ld.remove();bd.classList.remove("loading")}
+ else{var t0=performance.now(),min=2600,ready=false,fin=false,all=Promise.all([document.fonts?document.fonts.ready:0,new Promise(function(r){document.readyState==="complete"?r():addEventListener("load",r)})]);
+  all.then(function(){ready=true});setTimeout(function(){ready=true},6000);
+  (function tick(now){var p=Math.min(1,((now||performance.now())-t0)/min);if(!ready)p=Math.min(p,.92);var d=Math.round(p*100);
+   ld.style.setProperty("--p",d+"%");
+   if(p>=1&&!fin){fin=true;setTimeout(go,450)}else if(!fin)requestAnimationFrame(tick)})()}
+ // deterrent: block common developer-tool shortcuts, context menu and detect an open panel
+ // (cannot be made absolute; browsers always allow it)
+ document.addEventListener("contextmenu",function(e){e.preventDefault()});
+ document.addEventListener("keydown",function(e){var k=(e.key||"").toLowerCase(),c=e.ctrlKey,m=e.metaKey;
+  if(e.keyCode===123||k==="f12"||(c&&e.shiftKey&&"ijcekmo".indexOf(k)>-1)||(c&&k==="u")||(m&&e.altKey&&"ijcu".indexOf(k)>-1)||(m&&k==="u")){e.preventDefault();e.stopPropagation();return false}},true);
+ if(matchMedia("(pointer:fine)").matches){var root=document.documentElement;
+  setInterval(function(){var o=(outerWidth-innerWidth>200)||(outerHeight-innerHeight>320);root.classList.toggle("dt",o)},700)}
+})();
+</script>
+</body>
+</html>
